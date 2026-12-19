@@ -12,12 +12,12 @@ use Illuminate\Console\Command;
 class RagExportEvalCommand extends Command
 {
     protected $signature = 'rag:export-eval
-                            {--source=db : Sumber data uji: db (10 itinerary terbaru dari tabel itineraries) atau testset (file JSON)}
+                            {--source=db : Sumber data uji: db (5 itinerary terbaru dari tabel itineraries) atau testset (file JSON)}
                             {--input=../../evaluation/ragas/testset.json : Path file testset JSON (jika --source=testset)}
                             {--output=../../evaluation/ragas/eval_dataset.json : Path output dataset siap evaluasi RAGAS}
-                            {--limit=10 : Jumlah itinerary terbaru yang diambil (0 = default 10 untuk db, semua untuk testset)}';
+                            {--limit=5 : Jumlah itinerary terbaru yang diambil (0 = default 5 untuk db, semua untuk testset)}';
 
-    protected $description = 'Mengekspor dataset evaluasi RAGAS (eval_dataset.json) dari 10 itinerary terbaru di tabel itineraries atau dari file testset';
+    protected $description = 'Mengekspor dataset evaluasi RAGAS (eval_dataset.json) dari 5 itinerary terbaru di tabel itineraries atau dari file testset';
 
     public function handle(ItineraryController $controller, RagService $ragService): int
     {
@@ -26,7 +26,7 @@ class RagExportEvalCommand extends Command
         $limit = max(0, (int) $this->option('limit'));
 
         if ($source === 'db') {
-            return $this->exportFromDatabase($ragService, $outputPath, $limit > 0 ? $limit : 10);
+            return $this->exportFromDatabase($ragService, $outputPath, $limit > 0 ? $limit : 5);
         }
 
         if ($source === 'testset') {

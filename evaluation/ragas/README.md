@@ -29,13 +29,13 @@ php artisan rag:index
 
 ### 2. Ekspor Dataset Uji ke `eval_dataset.json`
 
-Secara default, perintah berikut mengambil **10 itinerary terbaru dari tabel `itineraries`** di database PostgreSQL, mencocokkannya dengan `RagService::retrieve()` dari `document_chunks`, menyusun jawaban & referensi dari korpus database, lalu menimpanya ke `evaluation/ragas/eval_dataset.json`:
+Secara default, perintah berikut mengambil **5 itinerary terbaru dari tabel `itineraries`** di database PostgreSQL, mencocokkannya dengan `RagService::retrieve()` dari `document_chunks`, menyusun jawaban & referensi dari korpus database, lalu menimpanya ke `evaluation/ragas/eval_dataset.json`:
 
 ```powershell
 php artisan rag:export-eval
 ```
 
-*(Opsional: jika ingin memakai skenario buatan dari `testset.json`, gunakan `php artisan rag:export-eval --source=testset`, atau ubah jumlah sampel dengan `--limit=10`)*
+*(Opsional: jika ingin memakai skenario buatan dari `testset.json`, gunakan `php artisan rag:export-eval --source=testset`, atau ubah jumlah sampel dengan `--limit=5`)*
 
 ### 3. Instal Dependensi Python RAGAS (Sekali Saja)
 

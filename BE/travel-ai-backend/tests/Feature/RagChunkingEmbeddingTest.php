@@ -467,8 +467,8 @@ class RagChunkingEmbeddingTest extends TestCase
             'metadata' => ['category_id' => $cat->id],
         ]);
 
-        // Buat 12 itinerary di DB untuk memastikan hanya 10 terbaru yang diekspor
-        for ($i = 1; $i <= 12; $i++) {
+        // Buat 7 itinerary di DB untuk memastikan hanya 5 terbaru yang diekspor
+        for ($i = 1; $i <= 7; $i++) {
             Itinerary::create([
                 'user_id' => $user->id,
                 'title' => "Trip Bali #{$i}",
@@ -515,10 +515,10 @@ class RagChunkingEmbeddingTest extends TestCase
 
             $this->assertFileExists($outputPath);
             $exported = json_decode((string) file_get_contents($outputPath), true);
-            $this->assertCount(10, $exported);
-            $this->assertSame(12, $exported[0]['itinerary_id']);
-            $this->assertSame(3, $exported[9]['itinerary_id']);
-            $this->assertStringContainsString('Trip Bali #12', $exported[0]['user_input']);
+            $this->assertCount(5, $exported);
+            $this->assertSame(7, $exported[0]['itinerary_id']);
+            $this->assertSame(3, $exported[4]['itinerary_id']);
+            $this->assertStringContainsString('Trip Bali #7', $exported[0]['user_input']);
             $this->assertStringContainsString('Pura Besakih', $exported[0]['retrieved_contexts'][0]);
             $this->assertStringContainsString('Pura Besakih', $exported[0]['response']);
             $this->assertStringContainsString('Karangasem', $exported[0]['reference']);
