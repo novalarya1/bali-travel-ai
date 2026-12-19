@@ -1,0 +1,22 @@
+# Python / RAGAS virtual environment & cache
+evaluation/ragas/.venv/
+evaluation/ragas/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Office lock / temp files
+~$*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

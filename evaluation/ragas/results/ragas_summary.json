@@ -1,0 +1,37 @@
+{
+  "evaluated_at": "2026-12-19T13:59:18",
+  "dataset_path": "D:\\Materi Penelitian\\2301010278_Noval Arya Wahyudhi_Sempro\\project\\evaluation\\ragas\\eval_dataset.json",
+  "sample_count": 10,
+  "judge_llm": "sumopod (deepseek-v4.1-flash:netra)",
+  "judge_embeddings": "sumopod (text-embedding-3-small)",
+  "metrics": {
+    "llm_context_precision_with_reference": {
+      "mean": 0.6286,
+      "min": 0.0,
+      "max": 0.9318,
+      "std": 0.26,
+      "valid_count": 10
+    },
+    "context_recall": {
+      "mean": 0.2833,
+      "min": 0.0588,
+      "max": 0.8261,
+      "std": 0.2124,
+      "valid_count": 10
+    },
+    "faithfulness": {
+      "mean": 0.1991,
+      "min": 0.0,
+      "max": 0.578,
+      "std": 0.2098,
+      "valid_count": 10
+    },
+    "answer_relevancy": {
+      "mean": 0.7262,
+      "min": 0.6932,
+      "max": 0.7478,
+      "std": 0.019,
+      "valid_count": 10
+    }
+  }
+}

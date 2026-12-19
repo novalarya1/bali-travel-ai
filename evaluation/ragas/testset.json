@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "user_input": "Buatkan itinerary wisata budaya dan pura bersejarah di Bali selama 2 hari dengan anggaran menengah.",
+    "days": 2,
+    "budget": "Menengah",
+    "reference": "Itinerary wisata budaya dan pura bersejarah di Bali selama 2 hari dengan anggaran menengah dapat mencakup Pura Besakih di Karangasem sebagai pura terbesar di lereng Gunung Agung, Pura Tirta Empul di Gianyar dengan mata air suci untuk melukat, Pura Tanah Lot di Tabanan yang ikonik di atas batu karang laut, serta Pura Ulun Danu Beratan di Bedugul."
+  },
+  {
+    "id": 2,
+    "user_input": "Rekomendasikan rencana perjalanan wisata alam dan air terjun di Bali Utara dan Gianyar selama 2 hari.",
+    "days": 2,
+    "budget": "Hemat",
+    "reference": "Rencana perjalanan wisata alam dan air terjun di Bali Utara (Buleleng) dan Gianyar selama 2 hari dapat mengunjungi Air Terjun Gitgit, Air Terjun Sekumpul, Air Terjun Banyumala, atau Air Terjun Aling-Aling di Buleleng, serta Air Terjun Tegenungan, Air Terjun Tibumana, atau Air Terjun Kanto Lampo di Gianyar dengan rincian jadwal dan estimasi biaya tiket masuk."
+  },
+  {
+    "id": 3,
+    "user_input": "Saya ingin liburan 2 hari fokus ke kawasan Ubud, sawah terasering, dan tempat ikoniknya dengan budget menengah.",
+    "days": 2,
+    "budget": "Menengah",
+    "reference": "Liburan 2 hari di kawasan Ubud, Gianyar dapat mengunjungi Tegallalang Rice Terrace untuk melihat pemandangan sawah berundak, Monkey Forest Ubud (Mandala Suci Wenara Wana) yang dihuni kera ekor panjang, serta berjalan santai di Bukit Campuhan dengan estimasi biaya makan, transportasi, dan tiket masuk."
+  },
+  {
+    "id": 4,
+    "user_input": "Susun jadwal liburan pantai di Bali Selatan selama 2 hari untuk anggaran hemat.",
+    "days": 2,
+    "budget": "Hemat",
+    "reference": "Jadwal liburan pantai di Bali Selatan (Badung) dengan anggaran hemat selama 2 hari mencakup pantai-pantai populer seperti Pantai Kuta, Pantai Pandawa, Pantai Melasti, Pantai Padang-Padang, atau Pantai Dreamland dengan aktivitas santai dari pagi hingga matahari terbenam serta estimasi pengeluaran hemat."
+  },
+  {
+    "id": 5,
+    "user_input": "Buatkan itinerary 2 hari ke daerah pegunungan Kintamani dan Danau Batur dengan suasana sejuk.",
+    "days": 2,
+    "budget": "Menengah",
+    "reference": "Itinerary 2 hari di kawasan pegunungan Kintamani, Bangli meliputi kunjungan ke Gunung Batur dan Penelokan untuk menikmati panorama kaldera, Danau Batur yang menjadi danau terbesar di Bali, serta wisata alam dataran tinggi di sekitarnya."
+  },
+  {
+    "id": 6,
+    "user_input": "Rencanakan wisata danau dan dataran tinggi Bedugul di Tabanan dan Buleleng selama 2 hari.",
+    "days": 2,
+    "budget": "Menengah",
+    "reference": "Wisata danau dan dataran tinggi di kawasan Bedugul dan Bali Tengah mencakup Danau Beratan di Tabanan, Danau Buyan, Danau Tamblingan, Wanagiri Hidden Hill, dan kawasan Munduk di Buleleng, dilengkapi tips membawa jaket karena udara dataran tinggi lebih dingin."
+  },
+  {
+    "id": 7,
+    "user_input": "Saya mau trip 2 hari ke Nusa Penida untuk melihat perbukitan dan pantai eksotis dengan budget menengah.",
+    "days": 2,
+    "budget": "Menengah",
+    "reference": "Trip 2 hari ke Nusa Penida, Klungkung dapat mencakup destinasi ikonik seperti Bukit Teletubbies Nusa Penida serta pantai dan tebing pesisir di Nusa Penida dengan susunan jadwal harian dan perkiraan biaya perjalanan."
+  },
+  {
+    "id": 8,
+    "user_input": "Buatkan itinerary wisata alam persawahan warisan budaya Jatiluwih dan sekitarnya selama 1 hari.",
+    "days": 1,
+    "budget": "Hemat",
+    "reference": "Itinerary 1 hari wisata alam persawahan di Tabanan berfokus pada Jatiluwih Rice Terraces yang terkenal dengan sistem irigasi tradisional subak dan panorama terasering hijau, serta dapat dikombinasikan dengan destinasi alam atau pura di Tabanan."
+  },
+  {
+    "id": 9,
+    "user_input": "Rekomendasikan liburan mewah 2 hari di Bali menggabungkan wisata alam, budaya, dan kuliner.",
+    "days": 2,
+    "budget": "Mewah",
+    "reference": "Liburan mewah 2 hari di Bali menggabungkan destinasi alam dan budaya populer seperti Ubud, Kintamani, atau kawasan pantai Bali Selatan dengan pilihan aktivitas dan kuliner berkelas menengah ke atas (mewah) sesuai estimasi biaya."
+  },
+  {
+    "id": 10,
+    "user_input": "Buatkan itinerary wisata alam dan bukit untuk menikmati sunrise dan pemandangan di Bali Timur selama 2 hari.",
+    "days": 2,
+    "budget": "Hemat",
+    "reference": "Itinerary wisata alam dan perbukitan di Bali Timur (Karangasem) selama 2 hari dapat mengunjungi Bukit Asah, Bukit Jambul, atau kawasan Gunung Agung dan sekitarnya untuk menikmati pemandangan matahari terbit, laut, dan perbukitan."
+  }
+]
