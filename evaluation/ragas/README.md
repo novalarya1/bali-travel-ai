@@ -22,7 +22,7 @@ Folder ini berisi pipeline evaluasi kuantitatif sistem RAG (**Chunking + Embeddi
 Di folder backend (`BE/travel-ai-backend`):
 
 ```powershell
-cd "d:\Materi Penelitian\2301010278_Noval Arya Wahyudhi_Sempro\project\BE\travel-ai-backend"
+cd "d:\project\BE\travel-ai-backend"
 php artisan migrate
 php artisan rag:index
 ```
@@ -40,7 +40,7 @@ php artisan rag:export-eval
 ### 3. Instal Dependensi Python RAGAS (Sekali Saja)
 
 ```powershell
-cd "d:\Materi Penelitian\2301010278_Noval Arya Wahyudhi_Sempro\project\evaluation\ragas"
+cd "d:\project\evaluation\ragas"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
